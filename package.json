@@ -1,0 +1,16 @@
+{
+  "name": "ai_video",
+  "version": "1.0.0",
+  "description": "Pixel-art music video: song-driven storyline, HTML5 canvas scenes, 1080p MP4 export",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "analyze": "node analyze.js",
+    "snap": "node snap.js",
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}
